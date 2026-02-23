@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="theme-color" content="#1a1a2e">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <title>Gallart Grupo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', -apple-system, BlinkMacSystemFont, sans-serif;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+            padding: 2rem 1rem;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 420px;
+            text-align: center;
+        }
+
+        .profile {
+            margin-bottom: 2rem;
+        }
+
+        .logo {
+            width: 200px;
+            max-width: 80%;
+            margin: 0 auto 1.5rem;
+        }
+
+        .logo img {
+            width: 100%;
+            height: auto;
+            border-radius: 12px;
+            background: white;
+            padding: 1rem;
+        }
+
+        .name {
+            font-size: 2rem;
+            font-weight: 700;
+            color: white;
+            margin-bottom: 0.5rem;
+            letter-spacing: 1px;
+        }
+
+        .tagline {
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 1rem;
+            font-weight: 400;
+        }
+
+        .links {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .link-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.75rem;
+            padding: 1rem 1.5rem;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 16px;
+            color: white;
+            text-decoration: none;
+            font-size: 1.1rem;
+            font-weight: 500;
+            transition: all 0.3s ease;
+        }
+
+        .link-btn:hover {
+            transform: translateY(-4px);
+            background: rgba(255, 255, 255, 0.2);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        .link-btn:active {
+            transform: translateY(-2px);
+        }
+
+        .link-btn.instagram {
+            background: linear-gradient(135deg, #833ab4 0%, #fd1d1d 50%, #fcb045 100%);
+            border: none;
+        }
+
+        .link-btn.instagram:hover {
+            box-shadow: 0 10px 30px rgba(131, 58, 180, 0.5);
+        }
+
+        .link-btn.google {
+            background: linear-gradient(135deg, #4285f4 0%, #34a853 50%, #fbbc05 100%);
+            border: none;
+        }
+
+        .link-btn.google:hover {
+            box-shadow: 0 10px 30px rgba(66, 133, 244, 0.5);
+        }
+
+        .link-icon {
+            font-size: 1.5rem;
+        }
+
+        .footer {
+            margin-top: 3rem;
+            color: rgba(255, 255, 255, 0.4);
+            font-size: 0.8rem;
+        }
+
+        /* Efecto de partículas de fondo */
+        .bg-decoration {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            overflow: hidden;
+            z-index: -1;
+        }
+
+        .bg-decoration::before,
+        .bg-decoration::after {
+            content: '';
+            position: absolute;
+            width: 400px;
+            height: 400px;
+            border-radius: 50%;
+            background: rgba(233, 69, 96, 0.1);
+            filter: blur(80px);
+        }
+
+        .bg-decoration::before {
+            top: -200px;
+            right: -100px;
+        }
+
+        .bg-decoration::after {
+            bottom: -200px;
+            left: -100px;
+            background: rgba(66, 133, 244, 0.1);
+        }
+    </style>
+</head>
+<body>
+    <div class="bg-decoration"></div>
+    
+    <div class="container">
+        <div class="profile">
+            <div class="logo"><img src="logo.png" alt="Gallart Grupo"></div>
+            <p class="tagline">Síguenos en redes sociales</p>
+        </div>
+
+        <div class="links">
+            <a href="https://www.instagram.com/gallartgrupo" target="_blank" rel="noopener" class="link-btn instagram">
+                <span class="link-icon">📸</span>
+                <span>Instagram</span>
+            </a>
+
+            <a href="https://search.google.com/local/writereview?placeid=ChIJFakN4LppaBIRqJywUQ0UgoU" target="_blank" rel="noopener" class="link-btn google">
+                <span class="link-icon">⭐</span>
+                <span>Déjanos una reseña en Google</span>
+            </a>
+        </div>
+
+        <div class="footer">
+            <p>© 2024 Gallart Grupo</p>
+        </div>
+    </div>
+</body>
+</html>
